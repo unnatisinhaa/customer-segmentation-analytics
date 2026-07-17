@@ -1,0 +1,5 @@
+cluster,customers,avg_recency_days,avg_frequency,avg_balance,subscribe_rate,overdraft_rate,avg_age,pct_of_base,value_rank,segment_label
+1,22138,998.67,1.68,1761.09,0.11,0.0,40.94,49.0,1.0,Core Mainstream (Untapped Potential)
+3,8043,218.5,5.23,1601.73,0.23,0.05,40.99,17.8,2.0,High-Value Responsive (Priority Cross-Sell)
+0,7164,997.63,7.44,1520.85,0.07,0.02,41.66,15.8,3.0,Over-Contacted / Fatigued (Reduce Touchpoints)
+2,7866,986.31,2.37,2.66,0.06,0.41,40.22,17.4,4.0,At-Risk / Low-Balance (Financial Vulnerability)

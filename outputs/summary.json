@@ -1,0 +1,64 @@
+{
+  "n_raw_records": 45211,
+  "n_after_dedup": 45211,
+  "n_customers": 45211,
+  "n_features_engineered": 6,
+  "chosen_k": 4,
+  "silhouette_score": 0.482,
+  "overall_subscribe_rate": 11.7,
+  "overall_overdraft_rate": 8.33,
+  "segments": [
+    {
+      "cluster": 1,
+      "customers": 22138,
+      "avg_recency_days": 998.67,
+      "avg_frequency": 1.68,
+      "avg_balance": 1761.09,
+      "subscribe_rate": 0.11,
+      "overdraft_rate": 0.0,
+      "avg_age": 40.94,
+      "pct_of_base": 49.0,
+      "value_rank": 1.0,
+      "segment_label": "Core Mainstream (Untapped Potential)"
+    },
+    {
+      "cluster": 3,
+      "customers": 8043,
+      "avg_recency_days": 218.5,
+      "avg_frequency": 5.23,
+      "avg_balance": 1601.73,
+      "subscribe_rate": 0.23,
+      "overdraft_rate": 0.05,
+      "avg_age": 40.99,
+      "pct_of_base": 17.8,
+      "value_rank": 2.0,
+      "segment_label": "High-Value Responsive (Priority Cross-Sell)"
+    },
+    {
+      "cluster": 0,
+      "customers": 7164,
+      "avg_recency_days": 997.63,
+      "avg_frequency": 7.44,
+      "avg_balance": 1520.85,
+      "subscribe_rate": 0.07,
+      "overdraft_rate": 0.02,
+      "avg_age": 41.66,
+      "pct_of_base": 15.8,
+      "value_rank": 3.0,
+      "segment_label": "Over-Contacted / Fatigued (Reduce Touchpoints)"
+    },
+    {
+      "cluster": 2,
+      "customers": 7866,
+      "avg_recency_days": 986.31,
+      "avg_frequency": 2.37,
+      "avg_balance": 2.66,
+      "subscribe_rate": 0.06,
+      "overdraft_rate": 0.41,
+      "avg_age": 40.22,
+      "pct_of_base": 17.4,
+      "value_rank": 4.0,
+      "segment_label": "At-Risk / Low-Balance (Financial Vulnerability)"
+    }
+  ]
+}
